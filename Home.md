@@ -15,6 +15,11 @@ El auto que usaremos sera un : LaTraxs Rally 4WD
 
 ![image](https://github.com/user-attachments/assets/0d946ab9-e03f-4b55-ab2b-f55cee630728)
 
+Este auto sin el plastico de carroceria mide 15 centimetros de ancho y 30 centimetros de largo.
+la siguiente imagen muestra como es el Traxxas sin la carroceria de plastico:
+![image](https://github.com/user-attachments/assets/e8e35027-4a38-4b2f-9af9-7843c8824d88)
+
+
 
 
 
