@@ -82,6 +82,10 @@ Esta bateria para no sobrecargar la rapsberry va conectada a un regulador de ten
 
 ![image](https://github.com/user-attachments/assets/452d89c5-3b11-46bb-a1a8-af6c1e94bb10)
 
+Para alimentar el traxxas , el auto ya traia sus baterias originales que es una batería LiPo (polímero de litio) de 7.4V con un conector de tipo Traxxas. La batería típica para este modelo es de 2 celdas (2S), y las capacidades comunes son de entre 3000mAh y 5000mAh, dependiendo de tus necesidades de duración y potencia.
+
+![image](https://github.com/user-attachments/assets/35091e68-f5e7-4433-9e99-61bb6beaa726)
+
 Los sensores que incorporamos son los HC04 que es un popular módulo de sensor de distancia basado en ultrasonido utilizado en una variedad de proyectos de electrónica y robótica. Este sensor mide la distancia a un objeto usando ondas ultrasónicas, lo que lo hace útil para aplicaciones como la detección de obstáculos, medición de distancia y navegación de robots.
 Su rango de medicion minima es de 2 cm y su distancia maxima es de 4 metros . su angulo de medicion es de 15 grados.
 
@@ -116,6 +120,8 @@ Motivos de eleccion :
 ![image](https://github.com/user-attachments/assets/c5e12386-e332-4b60-88c9-58656c0498f1)
 
 7-_Factor de ingenieria_
+
+
 
 
 
