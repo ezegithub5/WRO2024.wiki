@@ -42,7 +42,13 @@ Consta de:
 * Salida de Audio
 * 40 pines GPIO
 * Su sistema operativo es  Raspbian (ahora conocido como Raspberry Pi OS).
-* Tambien consta de un pin CSI para conectar su camara.
+* Tambien consta de un pin CSI para conectar su camara que se puede usar para tomar videos de alta definicion , asi tomar fotografias.
+
+Motivos de eleccion de la camara : 
+
+1. Facil integracion con rapsberry pi
+2. Bajo consumo tamalo compacto
+3. alta resolucion
 
 ![image](https://github.com/user-attachments/assets/eeaa81e1-6ff2-47d8-8267-2022521ac5b2)
 
@@ -68,7 +74,7 @@ Asi quedo el robot en una perspectiva real:
 
 _GESTION DE ENERGIA Y SENSORES_:
 
-Para la cobertura de alimentacion de la rapsberry pi 3 usamos usamos una bateria Floureon de 7.2 V que es recargable. La característica más relevante es que suelen utilizar tecnología de polímero de litio (LiPo) o de iones de litio (Li-ion), conocidas por su alta densidad de energía y su capacidad de proporcionar una fuente de alimentación estable para dispositivos.
+Para la cobertura de alimentacion de la rapsberry pi 3 usamos usamos una bateria Floureon de 7.2 V que es recargable y su duracion nos brinda gran autonomia aproximadamente 2 horas. La característica más relevante es que suelen utilizar tecnología de polímero de litio (LiPo) o de iones de litio (Li-ion), conocidas por su alta densidad de energía y su capacidad de proporcionar una fuente de alimentación estable para dispositivos.
 
 ![image](https://github.com/user-attachments/assets/c50aa4e4-95a6-4ae8-b24d-4ff39df61614)
 
@@ -87,7 +93,30 @@ Consta de 4 pines que son los siguientes:
 
 Su consumo es tipicamente bajo alrededor de 15 a 20 mA durante su operacion , su tiempo de medicion suele ser de unos pocos milisegundos, dependiendo de la distancia medida.
 
+Razones de eleccion : 
+1. Asequible
+2. Accesible
+3. Facil de usar , mucho contenido disponible en internet
+
 ![image](https://github.com/user-attachments/assets/d02c63cb-ceef-4c75-b611-ea44a5d069d0)
+
+**IMPLEMENTACION DEL MPU6050**:
+
+El MPU6050 es una unidad de medicion inercial o IMU de 6 grados de libertad pues combina un acelerometro de 3 ejes y un giroscopio de 3 ejes. Este sensor es muy utilizado en navegacion, goniometrica, estabilizacion.
+
+Interfaz de comunicacion: I2C
+Voltaje de trabajo : 3.3v
+
+Motivos de eleccion : 
+1. Bajo consumo
+2. Medicion precisa
+3. Tamaño compacto
+4. Asequible
+
+
+
+
+
 
 
 
