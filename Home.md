@@ -125,6 +125,11 @@ En esta parte de la documentacion explicremos el contexto de la estrategia y el 
 
 El robot se inicializa colocandolo de forma recta en el medio de la pista , al inicializarse el programa el robot avanza hasta detectar la pared que tiene en frente , luego con los sensores de ultrasonido de su costado define que pared esta mas lejos y supera el valor de 90 grados , en este caso la pared que supera este valor puede ser la izquierda o la derecha es decir que el robot girara para el lado que la pared supere este valor.
 
+Finalmente se definen las vueltas teniendo en cuenta que el robot va contando los lados que detecta , en este caso son 12 , luego de la deteccion de los lados se concluye que tiene que realizar 3 vueltas en total para terminar con el robot quieto.
+
+Lo que explicamos recien lo mostraremos con una diagramaciacion de flujo
+
+<img width="162" alt="Gestion de movilidad (1)" src="https://github.com/user-attachments/assets/a8fb7b93-a5dc-44d0-b55e-48032d7cb487">
 
 
 7-_Factor de ingenieria_
