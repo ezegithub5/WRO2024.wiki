@@ -8,7 +8,7 @@ Integrantes del equipo :
 
 **Introduccion** : en esta wiki documentaremos toda la informacion de los comopoenetes , armado , herramientas , diagramas de conexion etc que requerimos para el armado del robot que competira en la instancia regional de la Provincia de Salta , siguiendo el orden de las reglas en la parte de la documentacion.
 
-1-_Gestion de movilidad_.
+1-**_Gestion de movilidad_**.
 Nosotros iniciamos el chasis buscando algun auto a control remoto que cumpla con los requisitos con respecto a la cantidad de motores que podiamos usar osea 1 motor que empuje las ruedas traseras de una forma paralela y al mismo tiempo y que en la parte delantera cuente con un servomotor que gire 180 grados que es el que en si marcara el recorrido del robot, tambien tomamos en cuenta el tamaño del auto y que tan alto podria llegar a ser.
 
 El auto que usaremos sera un : LaTraxs Rally 4WD
@@ -72,7 +72,7 @@ Asi quedo el robot en una perspectiva real:
 
 
 
-2-_GESTION DE ENERGIA Y SENSORES_:
+2**-_GESTION DE ENERGIA Y SENSORES_**:
 
 Para la cobertura de alimentacion de la rapsberry pi 3 usamos usamos una bateria Floureon de 7.2 V que es recargable y su duracion nos brinda gran autonomia aproximadamente 2 horas. La característica más relevante es que suelen utilizar tecnología de polímero de litio (LiPo) o de iones de litio (Li-ion), conocidas por su alta densidad de energía y su capacidad de proporcionar una fuente de alimentación estable para dispositivos.
 
@@ -119,7 +119,7 @@ Motivos de eleccion :
 
 ![image](https://github.com/user-attachments/assets/c5e12386-e332-4b60-88c9-58656c0498f1)
 
-3_GESTION DE OBSTACULO_
+3**_GESTION DE OBSTACULO_**
 
 En esta parte de la documentacion explicremos el contexto de la estrategia y el funcionamiento que realizara el robot para superar los obstaculos  y lograr su objetivo
 
@@ -131,10 +131,14 @@ Lo que explicamos recien lo mostraremos con una diagramaciacion de flujo
 
 <img width="162" alt="Gestion de movilidad (1)" src="https://github.com/user-attachments/assets/a8fb7b93-a5dc-44d0-b55e-48032d7cb487">
 
-6_ UTILIZACION DEL GIT HUB_
+6**_ UTILIZACION DEL GIT HUB_**
 En este caso decidimos hacer la documentacion directamente en git hub.
-Link de documentacion : 
-7-_Factor de ingenieria_
+Link de documentacion : https://github.com/ezegithub5/WRO2024
+
+Este link pueden compartirlo para que mas gente conozca de nuestro proyecto.
+
+
+7-**_Factor de ingenieria_**
 
 En este caso nosotros al adquirir ya un chasis armado no requerimos de un kit de construccion.
 
