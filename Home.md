@@ -142,7 +142,7 @@ https://r.search.yahoo.com/_ylt=AwrFSYlTGcFmxcsefH2r9Qt.;_ylu=Y29sbwNiZjEEcG9zAz
 
 Y para los accesorios, soportes y distintos mecanimos que incorporamos al robot usamos la Diseñacion 3D DE FUSION 360.
 
-Link de pagina
+Link de pagina: https://r.search.yahoo.com/_ylt=AwrFdmwTHcFmRr4eXaGr9Qt.;_ylu=Y29sbwNiZjEEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1723960724/RO=10/RU=https%3a%2f%2fwww.autodesk.com%2fproducts%2ffusion-360%2fpersonal/RK=2/RS=kXEQWS9Kcc9Gn6HPJb4knI4Vhdk-
 
 Aun que no fue nada facil , fueron varios intentos de prueba y error , diseñar las piezas con su tamaño requerido ,hacer que todo encastre a la perfeccion y tomar medidas de alto ancho y largo de la mayoria de los componentes.
 
@@ -150,6 +150,9 @@ Aun que no fue nada facil , fueron varios intentos de prueba y error , diseñar 
 
 ![image](https://github.com/user-attachments/assets/1865511a-b4f1-4634-8f41-858f06bfc173) 
 ![image](https://github.com/user-attachments/assets/7914e499-9522-449c-bd28-e5fea1f562fb)
+
+
+
 
 
 
