@@ -119,8 +119,15 @@ Motivos de eleccion :
 
 ![image](https://github.com/user-attachments/assets/c5e12386-e332-4b60-88c9-58656c0498f1)
 
-7-_Factor de ingenieria_
+3_GESTION DE OBSTACULO_
 
+En esta parte de la documentacion explicremos el contexto de la estrategia y el funcionamiento que realizara el robot para superar los obstaculos  y lograr su objetivo
+
+El robot se inicializa colocandolo de forma recta en el medio de la pista , al inicializarse el programa el robot avanza hasta detectar la pared que tiene en frente , luego con los sensores de ultrasonido de su costado define que pared esta mas lejos y supera el valor de 90 grados , en este caso la pared que supera este valor puede ser la izquierda o la derecha es decir que el robot girara para el lado que la pared supere este valor.
+
+
+
+7-_Factor de ingenieria_
 
 
 
