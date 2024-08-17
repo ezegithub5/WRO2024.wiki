@@ -131,7 +131,9 @@ Lo que explicamos recien lo mostraremos con una diagramaciacion de flujo
 
 <img width="162" alt="Gestion de movilidad (1)" src="https://github.com/user-attachments/assets/a8fb7b93-a5dc-44d0-b55e-48032d7cb487">
 
-
+6_ UTILIZACION DEL GIT HUB_
+En este caso decidimos hacer la documentacion directamente en git hub.
+Link de documentacion : 
 7-_Factor de ingenieria_
 
 En este caso nosotros al adquirir ya un chasis armado no requerimos de un kit de construccion.
