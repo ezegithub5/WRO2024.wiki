@@ -136,6 +136,7 @@ Lo que explicamos recien lo mostraremos con una diagramaciacion de flujo
 
 6**_ UTILIZACION DEL GIT HUB_**
 En este caso decidimos hacer la documentacion directamente en git hub.
+
 Link de documentacion : https://github.com/ezegithub5/WRO2024
 
 Este link pueden compartirlo para que mas gente conozca de nuestro proyecto.
