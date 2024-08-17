@@ -1,12 +1,15 @@
 **DOCUMENTACION WRO 2024 IITA FUTUROS INGENIEROS**
 
+![image](https://github.com/user-attachments/assets/babecb9a-2286-4813-9143-d89fb3aac2ea)
+![image](https://github.com/user-attachments/assets/7091bba0-6863-4573-8431-619401681e2b)
+
 Integrantes del equipo : 
 * Joaquin Sanchez
 * Nicandro Sanchez
 * Mateo Vargas
 * Ezequiel Toconás
 
-**Introduccion** : en esta wiki documentaremos toda la informacion de los comopoenetes , armado , herramientas , diagramas de conexion etc que requerimos para el armado del robot que competira en la instancia regional de la Provincia de Salta , siguiendo el orden de las reglas en la parte de la documentacion.
+**Introduccion** : en esta wiki documentaremos toda la informacion de los comopoenetes , armado , herramientas , diagramas de conexion etc que requerimos para el armado del robot que competira en la instancia regional de la Provincia de Salta , siguiendo el orden de las reglas en la parte de la documentacion .
 
 1-**_Gestion de movilidad_**.
 Nosotros iniciamos el chasis buscando algun auto a control remoto que cumpla con los requisitos con respecto a la cantidad de motores que podiamos usar osea 1 motor que empuje las ruedas traseras de una forma paralela y al mismo tiempo y que en la parte delantera cuente con un servomotor que gire 180 grados que es el que en si marcara el recorrido del robot, tambien tomamos en cuenta el tamaño del auto y que tan alto podria llegar a ser.
