@@ -1,17 +1,14 @@
 **DOCUMENTACION WRO 2024 IITA FUTUROS INGENIEROS**
 
-![image](https://github.com/user-attachments/assets/babecb9a-2286-4813-9143-d89fb3aac2ea)
-![image](https://github.com/user-attachments/assets/7091bba0-6863-4573-8431-619401681e2b)
-
 Integrantes del equipo : 
 * Joaquin Sanchez
 * Nicandro Sanchez
-* Mateo Vargas
+* Mateo 
 * Ezequiel Toconás
 
-**Introduccion** : en esta wiki documentaremos toda la informacion de los comopoenetes , armado , herramientas , diagramas de conexion etc que requerimos para el armado del robot que competira en la instancia regional de la Provincia de Salta , siguiendo el orden de las reglas en la parte de la documentacion .
+**Introduccion** : en esta wiki documentaremos toda la informacion de los comopoenetes , armado , herramientas , diagramas de conexion etc que requerimos para el armado del robot que competira en la instancia regional de la Provincia de Salta , siguiendo el orden de las reglas en la parte de la documentacion.
 
-1-**_Gestion de movilidad_**.
+1-_Gestion de movilidad_.
 Nosotros iniciamos el chasis buscando algun auto a control remoto que cumpla con los requisitos con respecto a la cantidad de motores que podiamos usar osea 1 motor que empuje las ruedas traseras de una forma paralela y al mismo tiempo y que en la parte delantera cuente con un servomotor que gire 180 grados que es el que en si marcara el recorrido del robot, tambien tomamos en cuenta el tamaño del auto y que tan alto podria llegar a ser.
 
 El auto que usaremos sera un : LaTraxs Rally 4WD
@@ -75,7 +72,7 @@ Asi quedo el robot en una perspectiva real:
 
 
 
-2**-_GESTION DE ENERGIA Y SENSORES_**:
+2-_GESTION DE ENERGIA Y SENSORES_:
 
 Para la cobertura de alimentacion de la rapsberry pi 3 usamos usamos una bateria Floureon de 7.2 V que es recargable y su duracion nos brinda gran autonomia aproximadamente 2 horas. La característica más relevante es que suelen utilizar tecnología de polímero de litio (LiPo) o de iones de litio (Li-ion), conocidas por su alta densidad de energía y su capacidad de proporcionar una fuente de alimentación estable para dispositivos.
 
@@ -122,48 +119,7 @@ Motivos de eleccion :
 
 ![image](https://github.com/user-attachments/assets/c5e12386-e332-4b60-88c9-58656c0498f1)
 
-3**_GESTION DE OBSTACULO_**
-
-En esta parte de la documentacion explicremos el contexto de la estrategia y el funcionamiento que realizara el robot para superar los obstaculos  y lograr su objetivo
-
-El robot se inicializa colocandolo de forma recta en el medio de la pista , al inicializarse el programa el robot avanza hasta detectar la pared que tiene en frente , luego con los sensores de ultrasonido de su costado define que pared esta mas lejos y supera el valor de 90 grados , en este caso la pared que supera este valor puede ser la izquierda o la derecha es decir que el robot girara para el lado que la pared supere este valor.
-
-Finalmente se definen las vueltas teniendo en cuenta que el robot va contando los lados que detecta , en este caso son 12 , luego de la deteccion de los lados se concluye que tiene que realizar 3 vueltas en total para terminar con el robot quieto.
-
-Lo que explicamos recien lo mostraremos con una diagramaciacion de flujo
-
-<img width="162" alt="Gestion de movilidad (1)" src="https://github.com/user-attachments/assets/a8fb7b93-a5dc-44d0-b55e-48032d7cb487">
-
-6**_ UTILIZACION DEL GIT HUB_**
-En este caso decidimos hacer la documentacion directamente en git hub.
-
-Link de documentacion : https://github.com/ezegithub5/WRO2024
-
-Este link pueden compartirlo para que mas gente conozca de nuestro proyecto.
-
-
-7-**_Factor de ingenieria_**
-
-En este caso nosotros al adquirir ya un chasis armado no requerimos de un kit de construccion.
-
-El auto traxxas lo compramos desde su pagina inicial : 
-
-https://r.search.yahoo.com/_ylt=AwrFSYlTGcFmxcsefH2r9Qt.;_ylu=Y29sbwNiZjEEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1723959764/RO=10/RU=https%3a%2f%2flatrax.com%2f/RK=2/RS=UpNFZERQ4R1_T_O03v6TYARqIbw-
-
-Y para los accesorios, soportes y distintos mecanimos que incorporamos al robot usamos la Diseñacion 3D DE FUSION 360.
-
-Link de pagina: https://r.search.yahoo.com/_ylt=AwrFdmwTHcFmRr4eXaGr9Qt.;_ylu=Y29sbwNiZjEEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1723960724/RO=10/RU=https%3a%2f%2fwww.autodesk.com%2fproducts%2ffusion-360%2fpersonal/RK=2/RS=kXEQWS9Kcc9Gn6HPJb4knI4Vhdk-
-
-Aun que no fue nada facil , fueron varios intentos de prueba y error , diseñar las piezas con su tamaño requerido ,hacer que todo encastre a la perfeccion y tomar medidas de alto ancho y largo de la mayoria de los componentes.
-
-
-
-![image](https://github.com/user-attachments/assets/1865511a-b4f1-4634-8f41-858f06bfc173) 
-![image](https://github.com/user-attachments/assets/7914e499-9522-449c-bd28-e5fea1f562fb)
-
-
-
-
+7-_Factor de ingenieria_
 
 
 
